@@ -5,3 +5,4 @@ _tdsim.so
 _tdsim_comb.so
 .pytest_cache/
 ozsoy2026/results/cache/
+ozsoy2026/simulator/output/

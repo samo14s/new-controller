@@ -527,6 +527,8 @@ OZSOY_PDF=<paper.pdf> python -m pytest tests   # يضيف فحص الاسترج�
 
 ## 10. التشغيل
 
+المحاكي وحده، بلا حملات المقال، في حزمة مستقلة: [`simulator/`](simulator/) (تعليمات وأمثلة تعيد نتائج من المقال وفحص ذاتي)؛ `python simulator/make_zip.py` يبني منها `simulator/ozsoy2026_simulator.zip`.
+
 ```bash
 pip install numpy scipy matplotlib pymupdf
 cd ozsoy2026/src
