@@ -26,7 +26,7 @@ def main():
     data = {arc: open(path, "rb").read() for arc, path in files}
     sha_c = hashlib.sha256(data["tdsim.c"]).hexdigest()
     lines = [f"{NAME}: SHA-256 of every file",
-             f"tdsim.c build identifier (first 12 digits, stored with the article's results): {sha_c[:12]}",
+             f"tdsim.c build identifier (first 12 digits, recorded with the maps and basins of Section 4 of the article): {sha_c[:12]}",
              f"The six simulator modules are copies of src/ of the article's repository.", ""]
     lines += [f"{hashlib.sha256(data[arc]).hexdigest()}  {arc}" for arc in sorted(data)]
     data["MANIFEST.txt"] = ("\n".join(lines) + "\n").encode()

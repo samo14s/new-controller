@@ -1,4 +1,4 @@
-"""Quick self-check of the simulator (about 15 s after the first build).
+"""Quick self-check of the simulator (about 5-10 s, the first build included).
 
 Builds the two C libraries if needed, then checks the integrator against
 closed-form and exact references and reproduces stored results of the
@@ -24,7 +24,7 @@ from tdsim import simulate                             # noqa: E402
 from tdboundary import classify, classify_run          # noqa: E402
 from zoa import a_lim                                  # noqa: E402
 
-ARTICLE_BUILD = "09c87373c43f"       # simulator build stored with every result of the article
+ARTICLE_BUILD = "09c87373c43f"       # simulator build recorded with the maps and basins of Section 4
 VMAX = P.F_MAX / P.GA_GAIN           # 9 V
 SPR = P.STEPS_PER_REV
 ND = SPR // P.N_TEETH
